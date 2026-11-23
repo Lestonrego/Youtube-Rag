@@ -5,10 +5,7 @@ import time
 from groq import RateLimitError, BadRequestError
 
 video_urls = [
-    "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
-    "https://youtu.be/_Pyi12dn4Kw?si=ZNVAEYuEWwdMWbLa",
-    "https://youtu.be/nVhau51w6dM?si=pP01lRga_OrXK5qW",
-    "https://youtu.be/GDQF4ea6FBs?si=Kow6qX_LBY2U8GziL"
+    links,links,links
 ]
 
 TARGET_QUESTIONS = 20
