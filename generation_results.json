@@ -1,0 +1,416 @@
+[
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "What is the difference between data science and data analytics?",
+        "expected_answer": "Data science is an umbrella term that covers tasks such as data mining, forecasting, training machine learning models, and deploying AI applications, while data analytics is a specialization within data science that focuses on querying, interpreting, and visualizing datasets.",
+        "generated_answer": [
+            "I don't know.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide any correct or relevant information about the difference between data science and data analytics; it consists of error messages and a generic 'I don't know' statement, thus failing all metrics."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "What are the seven phases of the data science lifecycle?",
+        "expected_answer": "Identify a problem or opportunity, data mining, data cleaning, data exploration analysis, feature engineering, predictive modeling, and data visualization.",
+        "generated_answer": [
+            "I don't know.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide any of the seven phases of the data science lifecycle and contains only error messages, so it is factually incorrect, irrelevant, and incomplete."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "What skills and tools are recommended for a data scientist?",
+        "expected_answer": "Deep skills in machine learning and AI, proficiency in Python and R, and experience with big data platforms such as Hadoop or Apache Spark.",
+        "generated_answer": [
+            "I’m sorry, but I don’t have enough information from the transcript you provided to answer that question. The transcript appears to be an error message rather than a discussion of data‑science skills or tools. If you can share a different transcript or more context, I’d be happy to help!",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide any of the expected skills or tools and instead states lack of information, making it incorrect, irrelevant, and incomplete."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "What are the four types of analytics mentioned for data analysts, and give an example of each?",
+        "expected_answer": "Predictive analytics (e.g., forecasting cantaloupe sales or flu cases), prescriptive analytics (e.g., predicting tire wear and replacement), diagnostic analytics (e.g., pinpointing the reason a component failed on an assembly line), and descriptive analytics (e.g., analyzing subscriber gains/losses for a streaming provider).",
+        "generated_answer": [
+            "I don't know.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not mention any of the four analytics types or provide examples, so it is factually incorrect, irrelevant, and incomplete."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "Which skills are highlighted as important for a data analyst in the transcript?",
+        "expected_answer": "Analytical and programming skills, familiarity with databases, statistical analysis, and data visualization.",
+        "generated_answer": [
+            "I don’t know. The transcript provided does not contain any information about the skills highlighted for a data analyst.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide any of the expected skills and instead states uncertainty and includes unrelated error messages, making it factually incorrect, irrelevant, and incomplete."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "How does the transcript differentiate between data science and data analytics?",
+        "expected_answer": "Data science has a broader scope, involving complex machine learning algorithms and phases from data collection to predictive modeling, whereas data analytics focuses on using statistical tools to interpret existing data and answer specific questions, with less emphasis on creating new algorithms.",
+        "generated_answer": [
+            "I don’t know. The transcript you provided consists only of repeated error messages (“Sorry… we can’t process your request right now”) and does not contain any content that discusses or distinguishes between data science and data analytics. Without additional context or a proper transcript, I cannot provide a detailed explanation of how the video differentiates between those two fields.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide any information about the differences between data science and data analytics, so it is factually incorrect, irrelevant to the question, and incomplete."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "According to the transcript, what can you always keep in stock?",
+        "expected_answer": "cantaloupes and just about everything else",
+        "generated_answer": [
+            "I’m sorry, but I don’t have enough information to answer that question. The transcript you provided consists only of repeated error messages (“Sorry… we can’t process your request right now”) and does not contain any content about what can always be kept in stock. Without a relevant portion of the video’s transcript, I can’t determine the answer.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide the expected answer and fails to address the question."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "Which type of analytics helps pinpoint the reason an event occurred, as described in the chunk?",
+        "expected_answer": "Diagnostic analytics",
+        "generated_answer": [
+            "I don't know.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide the correct term 'Diagnostic analytics' and instead contains error messages, so it fails all metrics."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "According to the chunk, what are the job titles associated with data science and data analytics?",
+        "expected_answer": "Data scientist for data science and data analyst for data analytics.",
+        "generated_answer": [
+            "I’m sorry, but I don’t have enough information to answer that question. The transcript excerpt you provided consists only of repeated error messages (“Sorry…”) and generic web‑page styling code. It does not contain any mention of job titles, data science, or data analytics. Without additional context or a different portion of the transcript that actually discusses roles or positions, I can’t determine which job titles are associated with data science or data analytics. If you can provide the relevant section of the transcript that lists or describes those roles, I’d be happy to help you identify them.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide the expected job titles and instead states it lacks information, so it is factually incorrect, irrelevant, and incomplete."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "Which seven phases are typically followed in the data science lifecycle as described in the chunk?",
+        "expected_answer": "Identify a problem or opportunity, data mining, data cleaning, data exploration analysis, feature engineering, predictive modeling, data visualization.",
+        "generated_answer": [
+            "I’m sorry, but I don’t have enough information from the transcript you provided to identify the seven phases of the data‑science lifecycle. The excerpt appears to be a repeated error message rather than the content that outlines those phases. If you can share the relevant portion of the transcript that discusses the lifecycle, I’d be happy to help you list and explain the seven phases.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide any of the seven phases and instead offers an apology and irrelevant error messages."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "What iterative process does the chunk describe that data scientists use to achieve desired outcomes?",
+        "expected_answer": "Forming hypotheses and experiments to see if a desired outcome can be achieved using available data.",
+        "generated_answer": [
+            "I’m sorry, but I don’t have enough information to answer that question. The transcript you provided consists only of repeated error messages (“Sorry… we can’t process your request right now”) and does not contain any discussion of data‑science workflows or iterative processes. Without additional context or a more complete transcript, I can’t identify the specific iterative method that data scientists use to achieve desired outcomes.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide the expected information and states lack of data, so it is incorrect, irrelevant, and incomplete."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "What programming languages does the chunk mention as useful for a data scientist?",
+        "expected_answer": "Python and R.",
+        "generated_answer": [
+            "I don't know.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not mention Python or R and instead provides an error message, so it fails all metrics."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "Which big data platforms does the chunk suggest a data scientist should have experience with?",
+        "expected_answer": "Hadoop or Apache Spark.",
+        "generated_answer": [
+            "I’m sorry, but the transcript you provided does not contain any information about big‑data platforms. It appears to be a repeated error message from Google (“Sorry… we can’t process your request right now”), and there are no references to Hadoop, Spark, Hive, Flink, or any other data‑processing frameworks. Because the transcript lacks any mention of the platforms a data scientist should be familiar with, I don’t have enough information to answer the question. **Answer:** I don’t know.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide the expected platforms (Hadoop or Apache Spark) and instead states uncertainty, so it is factually incorrect, irrelevant, and incomplete."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "What are the four types of analytics described in the chunk?",
+        "expected_answer": "Predictive analytics, prescriptive analytics, diagnostic analytics, and descriptive analytics",
+        "generated_answer": [
+            "I’m sorry, but I don’t have enough information to answer that question. The transcript you provided consists mainly of repeated error messages (“Sorry… we’re sorry…”) and does not contain any discussion of analytics or any other content that would allow me to identify four types of analytics. If you can provide a different portion of the transcript that actually covers the topic, I’d be happy to help!",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide any of the four analytics types and instead states lack of information, so it is incorrect, irrelevant, and incomplete."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "Which example is used to illustrate predictive analytics in the chunk?",
+        "expected_answer": "Forecasting when cantaloupes would have all flown off the shelves",
+        "generated_answer": [
+            "I’m sorry, but I don’t have enough information to answer that question. The transcript you provided appears to be an error message (“Sorry… we can’t process your request right now”) rather than the actual content of the video. Because of that, there is no mention of any example used to illustrate predictive analytics in the chunk. If you can provide the correct transcript or a portion of it that includes the discussion of predictive analytics, I’d be happy to help identify the example.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide the expected example and instead states a lack of information, so it is incorrect, irrelevant, and incomplete."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "What example is given for diagnostic analytics in the chunk?",
+        "expected_answer": "Manufacturers analyzing a failed component on an assembly line to figure out the reason behind its failure",
+        "generated_answer": [
+            "I don't know.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide the expected example and contains unrelated error messages, so it fails all criteria."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "What example is provided for descriptive analytics in the chunk?",
+        "expected_answer": "A content streaming provider using descriptive analytics to understand how many subscribers it lost or gained over a given period and what content is being watched",
+        "generated_answer": [
+            "I’m sorry, but I don’t have enough information to answer that question. The transcript you provided appears to be an error message from Google (“Sorry… we’re sorry…”) rather than the actual content of the video. Because it contains no discussion of analytics or any examples, I can’t identify a specific example of descriptive analytics from it. If you can provide the correct transcript or a portion of the video that actually discusses descriptive analytics, I’d be happy to help you locate the example.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide the expected example of descriptive analytics and instead states lack of information."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "According to the chunk, what is the main difference between data analytics and data science?",
+        "expected_answer": "Data analytics focuses on using statistical tools to interpret existing data and offer actionable insights, while data science has a broader scope that can involve complex machine learning algorithms and covers phases from data collection to predictive modeling",
+        "generated_answer": [
+            "I don't know.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer contains no relevant or correct information about the difference between data analytics and data science; it is essentially a non‑answer with error messages."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "According to chunk 5, which skills are essential for a data analyst?",
+        "expected_answer": "Analytical and programming skills, familiarity with databases, statistical analysis, and data visualization.",
+        "generated_answer": [
+            "I don't know.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide any of the expected skills and is essentially a non‑answer with error messages."
+    },
+    {
+        "video_url": "https://youtu.be/dcXqhMqhZUo?si=6OEFhK3yiAYT00TE",
+        "question": "According to chunk 6, what items can you always keep in stock if you have data analytics right?",
+        "expected_answer": "Cantaloupes and just about everything else.",
+        "generated_answer": [
+            "I don’t know.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 1,
+        "relevance": 1,
+        "completeness": 1,
+        "reason": "The generated answer does not provide the correct items and is unrelated to the question."
+    },
+    {
+        "video_url": "https://youtu.be/_Pyi12dn4Kw?si=ZNVAEYuEWwdMWbLa",
+        "question": "What does Google say when it detects automated queries from a user's computer or network?",
+        "expected_answer": "We're sorry... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.",
+        "generated_answer": [
+            "When Google detects that a computer or network is making what it identifies as automated queries, the message it displays is essentially a warning that the request has been blocked for the safety of its users. The full text that appears on the screen is:> **“We’re sorry… but your computer or network may be sending automated queries. To protect our users, we can’t process your request right now. See Google Help for more information.”**This message is repeated in the transcript you provided, indicating that Google is informing the user that the request has been halted because it suspects automated activity. It also directs the user to Google Help for further details or guidance on how to resolve the issue.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 5,
+        "relevance": 5,
+        "completeness": 5,
+        "reason": "The generated answer contains the exact message Google displays, is factually correct, directly addresses the question, and includes all key information from the expected answer."
+    },
+    {
+        "video_url": "https://youtu.be/_Pyi12dn4Kw?si=ZNVAEYuEWwdMWbLa",
+        "question": "What does the error message say about why the request cannot be processed?",
+        "expected_answer": "Because your computer or network may be sending automated queries.",
+        "generated_answer": [
+            "The error message in the transcript explicitly states that the request cannot be processed because **your computer or network may be sending automated queries**. It explains that, in order to protect users, Google has blocked the request and is unable to fulfill it at that moment. The message also directs you to “See Google Help for more information,” indicating that further details or troubleshooting steps can be found in Google’s support resources.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 5,
+        "relevance": 5,
+        "completeness": 5,
+        "reason": "The generated answer accurately states the reason given in the error message—\"your computer or network may be sending automated queries\"—and directly addresses the question. It also includes additional context that does not detract from the core information, so it meets all criteria fully."
+    },
+    {
+        "video_url": "https://youtu.be/_Pyi12dn4Kw?si=ZNVAEYuEWwdMWbLa",
+        "question": "Which resource does the message suggest for more information?",
+        "expected_answer": "Google Help.",
+        "generated_answer": [
+            "The transcript repeatedly contains the line:> **“See Google Help for more information.”**This indicates that the message is directing viewers to consult **Google Help**—the official support and help center provided by Google—for additional details or assistance. The resource suggested is therefore the **Google Help** website or help center.",
+            [
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home",
+                "Sorry... body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }GoogleSorry...We're sorry...... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.See Google Help for more information.Google Home"
+            ]
+        ],
+        "correctness": 5,
+        "relevance": 5,
+        "completeness": 5,
+        "reason": "The generated answer correctly identifies \"Google Help\" as the resource suggested, directly addresses the question, and includes the essential information from the expected answer."
+    }
+]

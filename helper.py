@@ -6,7 +6,7 @@ import re
 from sentence_transformers import SentenceTransformer,CrossEncoder
 from groq import Groq
 
-# GROQ_API_KEY = ""
+GROQ_API_KEY = ""
 
 reranker = CrossEncoder('cross-encoder/ms-marco-MiniLM-L-6-v2')
 model = SentenceTransformer("all-MiniLM-L6-v2")
@@ -101,7 +101,7 @@ def get_response_from_query(db, query, k=4):
 
     # Step 7: Send to LLM
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-20b",
         messages=[
             {
                 "role": "system",
