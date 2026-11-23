@@ -1,6 +1,6 @@
 from groq import Groq
 
-GROQ_API_KEY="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"
+#GROQ_API_KEY=""
 
 client = Groq(api_key=GROQ_API_KEY)
 
